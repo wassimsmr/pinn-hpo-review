@@ -2,7 +2,7 @@
 
 Search code, screening decisions and coded data for the systematic scoping review
 
-> Semmar W., Maximov V. V. *Эволюционные и стохастические методы оптимизации архитектуры и гиперпараметров нейронных сетей, обучаемых с учётом физики: систематический обзор протоколов оценки* (Evolutionary and stochastic optimisation of the architecture and hyperparameters of physics-informed neural networks: a systematic review of evaluation protocols). Manuscript submitted to «Искусственный интеллект и принятие решений», 2026.
+> Semmar W., Maximov V. V. *Автоматическая оптимизация архитектуры и гиперпараметров нейронных сетей, обучаемых с учётом физики: систематический обзор протоколов оценки* (Automatic optimization of architectures and hyperparameters of physics-informed neural networks: a systematic review of evaluation protocols). Manuscript submitted to «Искусственный интеллект и принятие решений», 2026.
 
 The review maps studies that select the architecture or hyperparameters of physics-informed neural networks (PINNs) with an automatic search procedure (evolutionary, swarm, Bayesian, grid/random, gradient NAS, RL, LLM-guided). It then audits how these studies evaluate the search: whether the reference solution is used for selection, budget equality, baselines, number of search runs, statistics and code availability. Reporting follows PRISMA-ScR.
 
@@ -92,7 +92,7 @@ Code: MIT. Data and documentation: CC BY 4.0. See `LICENSE`.
 
 ## Кратко по-русски
 
-Репозиторий содержит материалы к обзору «Эволюционные и стохастические методы оптимизации архитектуры и гиперпараметров нейронных сетей, обучаемых с учётом физики: систематический обзор протоколов оценки» (В. Семмар, В. В. Максимов). В нём есть:
+Репозиторий содержит материалы к обзору «Автоматическая оптимизация архитектуры и гиперпараметров нейронных сетей, обучаемых с учётом физики: систематический обзор протоколов оценки» (В. Семмар, В. В. Максимов). В нём есть:
 
 - программы поиска по OpenAlex, Semantic Scholar и arXiv;
 - решения отбора по названию и аннотации для всех 1055 записей;

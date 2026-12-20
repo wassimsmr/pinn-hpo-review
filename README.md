@@ -24,6 +24,7 @@ The review maps studies that select the architecture or hyperparameters of physi
 | `fulltext/` | `extraction.csv` | Full-text decision and extracted fields for all 98 full texts sought |
 | | `audit_coded.csv` | Standardised audit codes for the 56 included studies (as reported in the article) |
 | `analysis/` | `analyse.py` | Regenerates the coded table and all counts in Tables 1–2 |
+| | `sensitivity.py` | Best/worst-case check for the 21 full texts that could not be retrieved |
 | | `fig1_prisma.png` | PRISMA flow diagram (Fig. 1) |
 
 ## PRISMA counts
@@ -60,6 +61,7 @@ cd ../screening && python kappa.py
 
 # 3. Audit counts (Tables 1–2)
 cd ../analysis && python analyse.py   # also writes fulltext/audit_coded_regenerated.csv
+python sensitivity.py                # bounds for the 21 missing full texts
 ```
 
 Optional API keys can be set as environment variables `OPENALEX_API_KEY` and `S2_API_KEY`.

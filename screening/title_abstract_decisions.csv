@@ -1,0 +1,1056 @@
+rec_id,code,note
+R0001,X5,review (no title; same as R0150)
+R0008,C,data-adaptive HP selection method for PINN weights
+R0009,X6,PINN surrogate inside BO for circuit design
+R0017,U,BO for PINN HPs in application
+R0020,U,BOHB for PINN HPs
+R0024,U,grid search
+R0025,X6,DE estimates physical parameters
+R0036,X1,
+R0045,X1,
+R0047,QU,HP tuning unclear if automatic [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0049,X2,
+R0051,X2,
+R0052,U,HPO in application
+R0053,U,PSO HP search; check PINN definition
+R0055,QU,BO applied to DNN; unclear for PINN [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0060,U,BO for architecture
+R0062,X5,
+R0067,U,HPO in evaluation
+R0070,X5,
+R0078,X2,
+R0087,X5,
+R0093,X5,
+R0094,X5,
+R0097,X1,
+R0100,X1,
+R0103,U,software suite with Optuna-tuned PINN
+R0104,X6,PINN as surrogate in BO
+R0106,X2,
+R0107,QC,PINN failure atlas; HP tuning vs structural factors
+R0108,C,hybrid random+grid search for PINN architecture
+R0114,U,BO strategy
+R0115,C,BOHB co-optimisation of HP/optimiser/loss
+R0118,C,PINN-DARTS
+R0119,X2,
+R0122,X1,
+R0123,X2,one-factor sensitivity
+R0126,U,
+R0131,X6,BO estimates aquifer parameters
+R0133,X2,
+R0138,X5,
+R0140,X5,
+R0147,C,RL framework Auto-PINNs (no abstract)
+R0148,C,BO for boundary-function design (hard constraints)
+R0149,X5,
+R0150,X5,
+R0151,QC,bandit NAS for SciML surrogate; PINN?
+R0152,C,Bayesian HPO of PINN (NLS)
+R0153,C,TPE over 9 PINN HPs
+R0154,X1,
+R0155,C,BO of PINN structure (FHN)
+R0157,C,Bayesian evidence for HP selection
+R0165,U,no abstract
+R0167,X8,data deposit (link R0103)
+R0169,U,BO for fusion weights
+R0171,C,CINAS-PINN NAS
+R0172,X8,code deposit
+R0174,X8,code deposit; PINN with NAS (find parent study)
+R0180,X2,
+R0181,X5,
+R0192,C,new metaheuristic applied to PINN architecture search
+R0193,X8,code repository
+R0197,QU,optimising hyperparameters unclear [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0198,X1,
+R0201,QU,PINN? HP tuning [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0203,X2,thesis; BO over function spaces
+R0204,U,BO tunes loss weights (Deep Ritz)
+R0208,X2,
+R0217,C,BO-PINN vs standard PINN comparison
+R0219,U,
+R0220,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0225,U,Optuna + leave-one-batch-out CV (selection criterion of interest)
+R0226,X5,review
+R0228,C,Evo-NAS-PINN
+R0231,C,Buzaev 2026 two-stage evolutionary HPO
+R0233,X2,grid search for DT/RF only
+R0236,QC,operator-informed NAS; PINN?
+R0239,X6,
+R0241,U,Optuna architecture search; loss insufficient for selection (note for discussion)
+R0248,X5,
+R0257,X1,
+R0258,U,HP tuning algorithm part of framework
+R0267,U,BO for constraint weights
+R0270,X1,
+R0276,C,PSO HPO of PINN (9 HPs)
+R0277,C,HP selection for biologically-informed NNs
+R0278,X1,
+R0282,C,TPE tuning of PINNs
+R0283,U,staged HPO; PINN definition to check
+R0287,X5,
+R0289,U,grid search
+R0292,X1,
+R0293,X2,
+R0294,X2,
+R0296,QC,LLM automates PINN set-up incl. HP?
+R0297,U,
+R0300,X5,
+R0301,X5,
+R0302,X5,
+R0304,X1,
+R0306,X5,
+R0307,X5,
+R0308,U,RL adaptive HPO
+R0312,X6,
+R0317,X8,code repository
+R0319,U,Optuna
+R0323,U,
+R0327,C,NSGA-II multi-objective HPO incl. PINN models
+R0332,U,BO for HP; PINN definition to check
+R0334,C,TPE vs NSGA-II vs NSGA-III NAS for FEM-anchored PINN
+R0335,C,NAS-PINNv2
+R0338,QC,from HPO to hybrid CNN-PINN (no abstract text)
+R0351,X6,
+R0355,X2,
+R0356,QU,BO + PINN parameter identification: HP or physical parameters? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0363,X2,
+R0367,U,
+R0371,X8,code/data deposit
+R0377,X8,code deposit with Optuna nested LOO
+R0379,X6,
+R0383,X6,
+R0389,QU,systematic tuning manual or automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0391,X8,
+R0394,U,
+R0398,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0403,QC,HPO in title; no abstract
+R0406,X2,
+R0411,U,
+R0414,U,Optuna; Norwegian abstract (language check)
+R0420,U,
+R0421,U,
+R0427,X2,
+R0430,X2,manual HPO
+R0433,C,PINNAS for integral equations (no abstract)
+R0435,C,evolved online adaptation policies for PINN training
+R0437,X5,
+R0441,X1,
+R0444,X5,
+R0449,X8,"code/data deposit; FIND parent paper ""Reassessing vanilla PINNs"" (HP search for baselines)"
+R0451,X2,
+R0457,U,uses NAS-PINN
+R0458,X5,
+R0463,X1,
+R0466,QC,BO vs FiLM comparison; no abstract
+R0467,X5,duplicate of R0226
+R0468,X2,
+R0481,QC,HP selection with exact reference? automatic?
+R0485,X4,
+R0495,X5,
+R0496,X2,
+R0497,X2,
+R0499,U,architecture by fully supervised NAS (reference-data selection) - leakage example; parent of R0174
+R0500,X2,
+R0501,X5,
+R0506,X6,
+R0508,X6,
+R0516,X8,trained models deposit
+R0521,X6,
+R0524,X6,
+R0535,X1,
+R0545,QU,physically-informed guidance for HP selection? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0546,X1,
+R0554,U,no abstract
+R0558,X2,
+R0577,U,
+R0579,U,
+R0583,C,DARTS-guided PINN
+R0584,X1,
+R0588,QU,architecture configurations evaluated; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0593,C,automated design of PICNN architecture and loss
+R0594,C,AutoML/BO exact-Dirichlet PINN; HP sensitivity
+R0595,U,
+R0596,U,
+R0599,C,BO-SA-PINNs
+R0600,X2,
+R0602,X2,
+R0609,QC,C vs author I-use: resolve on full text
+R0613,X4,
+R0617,X2,
+R0619,X6,
+R0620,X1,
+R0621,X5,
+R0626,U,
+R0631,X2,
+R0633,U,NAS-guided PINN in application
+R0634,U,NASPINN in application
+R0635,U,
+R0641,QC,C vs author I-use: resolve on full text
+R0644,QU,HP tuning among strategies; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0645,DUP,thesis (Chadha) assumed to report the same TPE deep-energy-method study as R0952 — verify if cited
+R0646,X2,
+R0649,X2,
+R0651,X2,
+R0657,C,HOMO-PINN
+R0665,QC,HP tuning in PINN architecture (no abstract)
+R0668,X2,
+R0669,U,
+R0674,X2,
+R0676,C,BO over kernel hyperparameters of physics-informed ELM
+R0681,X1,
+R0684,X2,
+R0685,U,
+R0693,X6,
+R0694,U,NASPINN in application (same group as R0633/R0634)
+R0697,C,NTK-guided boundary function design and HP (no abstract; related R0148)
+R0698,X1,
+R0699,X2,
+R0702,U,Bayesian HPO with loss-component analysis
+R0705,C,PINN HPO for beam deformation (no abstract) - confirm
+R0721,X2,
+R0723,C,HP tuning strategy tailored to PINN parameter estimation
+R0725,X6,
+R0726,C,systematic PINN HPO (nano-beams)
+R0729,U,Optuna
+R0739,U,
+R0740,QU,systematically optimized through HP tuning automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0746,X6,inverse design (duplicate of R0747)
+R0747,X6,
+R0751,U,no abstract
+R0753,X2,
+R0754,C,PINNsAgent LLM automated configuration
+R0758,U,PSO for PINN HPs
+R0766,X5,
+R0767,X2,
+R0770,X5,
+R0776,U,
+R0777,QU,HP of PINN surrogate for wing profiles? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0778,X4,
+R0781,X6,
+R0782,U,
+R0783,X5,
+R0784,X2,
+R0785,X2,
+R0786,U,Optuna
+R0787,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0797,QC,automatic vs manual HP tuning comparison?
+R0800,C,PSO vs RS for PINN HP tuning (gas turbine)
+R0805,X2,
+R0807,X2,
+R0814,X5,
+R0815,QC,improved generic PINN framework incl. HP optimisation?
+R0819,X2,
+R0821,QU,network architecture search for physics NN? PINN? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0823,DUP,duplicate of R0593 (Auto-PICNN)
+R0825,U,AutoML HP tuning
+R0828,X2,
+R0831,X5,
+R0834,X2,
+R0835,C,evolutionary discovery of PINN models
+R0837,X5,
+R0839,X5,
+R0842,U,
+R0846,X2,
+R0848,QU,HP ratio study; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0852,X2,
+R0855,U,
+R0857,C,BO for Bayesian PINN HPs (ROA)
+R0867,X2,sensitivity analysis
+R0871,C,case studies + GP-BO for PINN HPs/loss weights
+R0873,C,NAS-PINN for plasma arc
+R0876,U,multi-stage HPO scheme
+R0880,X2,
+R0885,QU,grid-search-like procedure vs trial; check [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0886,X2,
+R0887,C,HPO approach for causal-marching PINNs (hyperelasticity)
+R0890,QU,HP/architecture adjustment; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0894,X6,
+R0895,X6,
+R0901,X6,
+R0905,QU,HP optimisation discussed; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0906,QU,HP tuning transferred between cases; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0909,U,Optuna
+R0910,C,Buzaev 2024 DE architecture search (Doklady Math)
+R0924,U,
+R0928,X6,BO estimates wave velocities (inverse parameters)
+R0936,C,engineering-guided HP search of PINNs (I-FENN)
+R0938,C,Lazovskaya et al. evolutionary PINN architecture (EN version; eLibrary E1)
+R0939,C,MOPINNs evolutionary multi-objective
+R0942,X2,
+R0946,C,Escapil-Inchauspé & Ruz Helmholtz HPO
+R0947,C,GA HPO for PINNs (no abstract)
+R0948,C,PINN HPO for discontinuous heat conduction
+R0949,C,common HPO methods for PINNs (high-dim Helmholtz)
+R0950,C,Kaplarević-Mališić 2023 PINN/GA
+R0952,C,architecture selection for deep energy method (HP interactions)
+R0953,X2,
+R0954,X2,
+R0955,X2,
+R0956,X4,
+R0958,C,NAS-PINN (2023)
+R0964,QC,HP optimisation before physics constraints; automatic?
+R0965,U,BO for network size
+R0974,C,physics-informed RNN + HPO (no abstract)
+R0979,X2,
+R0981,X2,
+R0985,X2,
+R0988,X8,data deposit (parent R0924)
+R0989,QC,thesis: BO-based HPO for PINNs (one chapter)
+R0991,X2,best practices; check whether HP search reported
+R0992,X2,
+R0996,X2,
+R0997,C,Auto-PINN
+R0998,C,AutoPINN (AutoML meets PINN)
+R1002,X2,
+R1004,X2,
+R1005,U,systematic HP search (PENN constitutive; check PINN definition)
+R1006,X2,
+R1012,X2,
+R1015,C,optimal architecture discovery for PINNs (no abstract)
+R1025,X5,
+R1029,X1,
+R1030,X2,
+R1032,U,duplicate/version of R1005
+R1038,X2,
+R1039,X2,
+R1046,X2,
+R1047,C,BO meta-learning of sPINN HPs vs empirical
+R1048,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R1052,X2,
+R1053,C,modified NAS-based PINN (groundwater)
+R0002,QC,MOO framework for loss weighting: outer search or in-training?
+R0006,X1,
+R0016,X3,metaheuristic weight training (heuristic PINN)
+R0018,X6,
+R0021,X6,
+R0022,X6,
+R0026,X1,
+R0033,X3,evolution strategy trains PINN weights
+R0035,QC,duplicate of R0002
+R0037,X2,
+R0039,X1,
+R0042,X6,
+R0046,X6,
+R0056,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0058,X6,
+R0059,X2,
+R0071,X5,
+R0072,X6,
+R0074,X6,
+R0075,X5,
+R0084,X1,
+R0085,X1,
+R0090,X6,
+R0091,C,multi-agent LLM system designing SciML architectures/losses
+R0092,X5,
+R0095,X5,
+R0096,X5,
+R0098,X6,
+R0101,X5,
+R0102,X6,
+R0105,X8,
+R0109,X6,
+R0112,X5,
+R0113,X2,
+R0130,X5,
+R0134,X5,
+R0135,X5,
+R0136,X5,
+R0137,X5,
+R0139,X5,
+R0141,X5,
+R0142,X6,
+R0156,X6,
+R0159,X6,
+R0160,X5,
+R0161,X2,
+R0164,X1,
+R0166,X2,
+R0168,X6,
+R0170,X2,
+R0176,X1,
+R0177,X5,background: MOO pitfalls in ML
+R0182,X5,
+R0185,X6,
+R0194,X6,
+R0195,C,cuckoo search for fPINN architecture and HPs
+R0205,X5,
+R0206,X1,
+R0207,X5,
+R0211,X6,
+R0213,X2,
+R0215,X6,
+R0227,C,EA-guided LLM for PINN design (Yang et al.)
+R0229,QC,Baldwin effect: evolutionary meta-learning; what is evolved?
+R0230,X5,Evo-PINN survey (Wong et al.) - key background
+R0237,X6,
+R0242,X2,
+R0249,X2,
+R0252,QC,GA-guided mixture-of-experts (no abstract)
+R0255,X3,GA initialisation of weights
+R0256,C,GA searches PINN loss weights
+R0259,X2,
+R0261,X5,
+R0268,X6,
+R0271,X3,
+R0274,X6,
+R0275,X2,
+R0279,X1,
+R0280,X1,
+R0285,X6,
+R0286,U,PSO-PINN (no abstract)
+R0290,U,IWOA optimises PINN HPs
+R0305,X5,
+R0310,X5,
+R0313,X2,PINN vs GA comparison for inverse problem
+R0315,X5,
+R0316,X6,
+R0320,X6,
+R0321,X5,
+R0324,QC,evolutionary MOO in physics-informed operator nets: outer search?
+R0326,X1,
+R0328,X6,
+R0331,X2,
+R0333,X1,
+R0336,X2,
+R0340,X1,
+R0342,X1,
+R0344,X5,
+R0345,X5,
+R0346,X2,
+R0350,X5,
+R0352,X1,
+R0354,X6,
+R0361,X6,
+R0370,X1,
+R0372,X5,
+R0390,QU,what does hybrid PSO optimise? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0393,X6,
+R0401,X2,
+R0405,QU,evolutionary optimisation in PINN-NMPC [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0424,X6,
+R0428,QU,neuro-evolution for parameter inference [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0434,C,PINNForge evolutionary design
+R0436,X2,
+R0438,X2,
+R0442,X2,
+R0448,QU,PSO-PINN: PSO for HP or weights? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0450,X2,
+R0454,X6,
+R0460,X6,
+R0461,X1,
+R0462,X6,
+R0464,X6,
+R0470,X2,
+R0471,X6,
+R0473,X6,
+R0475,X6,
+R0479,X8,
+R0482,X2,
+R0487,X2,
+R0492,X6,
+R0493,X1,
+R0502,X5,
+R0505,X5,
+R0507,X1,
+R0512,X1,
+R0514,X1,
+R0517,X6,
+R0522,X2,
+R0525,X2,
+R0527,X2,
+R0533,X1,
+R0536,X5,
+R0538,X1,
+R0540,X1,
+R0543,X6,
+R0553,QU, [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0555,QU,PSO-PINN no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0557,X6,
+R0569,X2,
+R0571,X1,
+R0576,X2,
+R0580,X5,
+R0581,X1,
+R0582,X6,
+R0586,QU,optimized parallel PINN [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0590,X2,
+R0591,X5,
+R0592,X5,
+R0598,QU,PSO-PINN no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0601,X2,
+R0604,X2,
+R0607,X6,
+R0611,X3,
+R0612,X5,
+R0616,X2,
+R0622,X6,
+R0627,QU,PINN + hybrid optimiser [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0628,X6,
+R0632,X6,
+R0636,X1,
+R0639,X1,
+R0643,X1,
+R0648,X1,
+R0652,QU,GA-hybrid PINN no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0654,X2,
+R0655,X2,
+R0659,X5,
+R0661,X1,
+R0662,X5,
+R0663,QU,PSO-PINN no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0664,X6,
+R0670,X6,
+R0671,X6,
+R0673,X6,
+R0675,X2,
+R0677,X5,
+R0679,X2,
+R0680,X6,
+R0683,X6,
+R0691,X2,
+R0692,X1,
+R0703,QU,'optimized PINN' [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0706,X2,
+R0707,QU,PSO-based PINN no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0709,X6,
+R0710,X2,
+R0714,X6,
+R0716,X1,
+R0717,X1,
+R0719,X1,
+R0728,X2,
+R0730,QU,PSO optimises 'model parameters' [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0734,X6,
+R0735,X2,
+R0736,X2,
+R0737,X5,
+R0738,X2,
+R0757,X2,
+R0761,QU,optimized AI models; PINN? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0762,X2,
+R0765,X2,
+R0768,X1,
+R0769,X5,
+R0772,X2,
+R0775,X1,
+R0779,X6,
+R0780,X2,
+R0789,X2,
+R0790,X1,
+R0793,X3,
+R0794,X4,"author check: optimiser updates self-adaptive point weights, not HPs (agreed)"
+R0795,X1,
+R0798,X1,
+R0799,X5,
+R0802,X1,
+R0806,X6,
+R0816,X1,
+R0817,X5,
+R0818,X3,
+R0824,X2,
+R0826,X2,
+R0832,X6,
+R0833,X6,
+R0836,X2,
+R0840,X6,
+R0841,X3,CMA-ES + GD training
+R0856,X5,
+R0862,X2,
+R0864,X2,
+R0866,X3,
+R0870,QU,'optimized PINN' [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0878,X6,
+R0882,X6,
+R0883,X6,
+R0904,X5,
+R0907,X6,
+R0911,X2,
+R0914,X6,
+R0921,X3,
+R0926,QC,Pareto-front EAs for PINNs (Lazovskaya group)
+R0930,X2,
+R0934,X2,
+R0940,QC,evolutionary PINN learning algorithms
+R0959,X3,neuroevolution of weights (benchmark) - background
+R0960,X3,neuroevolution of weights - background
+R0961,X3,NSGA-II in training
+R0962,X3,
+R0977,X2,
+R0980,X2,
+R0982,X2,
+R0984,X3,author check: GA initialises trainable weights (agreed)
+R1009,X3,neuroevolution of weights - background
+R1011,QC,MOPINNs 2022: what is evolved?
+R1013,X1,
+R1014,X2,
+R1023,X3,PSO training
+R1027,X3,transfer neuroevolution - background
+R1043,X2,
+R0003,U,BO-PINN; no abstract
+R0004,X2,"no search procedure in title/abstract (default rule, group C)"
+R0005,X2,"no search procedure in title/abstract (default rule, group C)"
+R0007,X2,"no search procedure in title/abstract (default rule, group C)"
+R0010,X2,"no search procedure in title/abstract (default rule, group C)"
+R0011,X2,"no search procedure in title/abstract (default rule, group C)"
+R0012,X2,"no search procedure in title/abstract (default rule, group C)"
+R0013,X2,"no search procedure in title/abstract (default rule, group C)"
+R0014,X2,"no search procedure in title/abstract (default rule, group C)"
+R0015,X2,"no search procedure in title/abstract (default rule, group C)"
+R0019,QU,PLO-optimised PINN: HP or weights? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0023,X2,"no search procedure in title/abstract (default rule, group C)"
+R0027,QU,RSA-optimised PINN; no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0028,X2,"no search procedure in title/abstract (default rule, group C)"
+R0029,X2,"no search procedure in title/abstract (default rule, group C)"
+R0030,X2,"no search procedure in title/abstract (default rule, group C)"
+R0031,X2,"no search procedure in title/abstract (default rule, group C)"
+R0032,X2,"no search procedure in title/abstract (default rule, group C)"
+R0034,C,multi-agent automated PINN design; no abstract
+R0038,X2,"no search procedure in title/abstract (default rule, group C)"
+R0040,X2,"no search procedure in title/abstract (default rule, group C)"
+R0041,X2,"no search procedure in title/abstract (default rule, group C)"
+R0043,X2,"no search procedure in title/abstract (default rule, group C)"
+R0044,X2,"no search procedure in title/abstract (default rule, group C)"
+R0048,X2,"no search procedure in title/abstract (default rule, group C)"
+R0050,X2,"no search procedure in title/abstract (default rule, group C)"
+R0054,X2,"no search procedure in title/abstract (default rule, group C)"
+R0057,X2,"no search procedure in title/abstract (default rule, group C)"
+R0061,X2,"no search procedure in title/abstract (default rule, group C)"
+R0063,X2,"no search procedure in title/abstract (default rule, group C)"
+R0064,C,self-adaptive PINN architecture optimisation; no abstract
+R0065,X2,"no search procedure in title/abstract (default rule, group C)"
+R0066,X2,"no search procedure in title/abstract (default rule, group C)"
+R0068,X2,"no search procedure in title/abstract (default rule, group C)"
+R0069,X2,"no search procedure in title/abstract (default rule, group C)"
+R0073,X2,"no search procedure in title/abstract (default rule, group C)"
+R0076,X2,"no search procedure in title/abstract (default rule, group C)"
+R0077,X2,"no search procedure in title/abstract (default rule, group C)"
+R0079,X2,"no search procedure in title/abstract (default rule, group C)"
+R0080,X2,"no search procedure in title/abstract (default rule, group C)"
+R0081,X2,"no search procedure in title/abstract (default rule, group C)"
+R0082,X2,"no search procedure in title/abstract (default rule, group C)"
+R0083,U,BO physics-informed LSTM; no abstract
+R0086,X2,"no search procedure in title/abstract (default rule, group C)"
+R0088,X2,"no search procedure in title/abstract (default rule, group C)"
+R0089,X2,"no search procedure in title/abstract (default rule, group C)"
+R0099,X2,"no search procedure in title/abstract (default rule, group C)"
+R0110,QC,optimised architecture; how?
+R0111,X2,"no search procedure in title/abstract (default rule, group C)"
+R0116,X2,"no search procedure in title/abstract (default rule, group C)"
+R0117,X2,"no search procedure in title/abstract (default rule, group C)"
+R0120,X2,"no search procedure in title/abstract (default rule, group C)"
+R0121,X2,"no search procedure in title/abstract (default rule, group C)"
+R0124,X2,"no search procedure in title/abstract (default rule, group C)"
+R0125,X2,"no search procedure in title/abstract (default rule, group C)"
+R0127,QU,HP impact study; automatic? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0128,X2,"no search procedure in title/abstract (default rule, group C)"
+R0129,X2,"no search procedure in title/abstract (default rule, group C)"
+R0132,X2,"no search procedure in title/abstract (default rule, group C)"
+R0143,X2,"no search procedure in title/abstract (default rule, group C)"
+R0144,X2,"no search procedure in title/abstract (default rule, group C)"
+R0145,X2,"no search procedure in title/abstract (default rule, group C)"
+R0146,X2,"no search procedure in title/abstract (default rule, group C)"
+R0158,X2,"no search procedure in title/abstract (default rule, group C)"
+R0162,X2,"no search procedure in title/abstract (default rule, group C)"
+R0163,X2,"no search procedure in title/abstract (default rule, group C)"
+R0173,X2,"no search procedure in title/abstract (default rule, group C)"
+R0175,X2,"no search procedure in title/abstract (default rule, group C)"
+R0178,X2,"no search procedure in title/abstract (default rule, group C)"
+R0179,X2,"no search procedure in title/abstract (default rule, group C)"
+R0183,X2,"no search procedure in title/abstract (default rule, group C)"
+R0184,X2,"no search procedure in title/abstract (default rule, group C)"
+R0186,X2,"no search procedure in title/abstract (default rule, group C)"
+R0187,X2,"no search procedure in title/abstract (default rule, group C)"
+R0188,X2,"no search procedure in title/abstract (default rule, group C)"
+R0189,X2,"no search procedure in title/abstract (default rule, group C)"
+R0190,X2,"no search procedure in title/abstract (default rule, group C)"
+R0191,X2,"no search procedure in title/abstract (default rule, group C)"
+R0196,X2,"no search procedure in title/abstract (default rule, group C)"
+R0199,X2,"no search procedure in title/abstract (default rule, group C)"
+R0200,X2,"no search procedure in title/abstract (default rule, group C)"
+R0202,X2,"no search procedure in title/abstract (default rule, group C)"
+R0209,X2,"no search procedure in title/abstract (default rule, group C)"
+R0210,X2,"no search procedure in title/abstract (default rule, group C)"
+R0212,X2,"no search procedure in title/abstract (default rule, group C)"
+R0214,X2,"no search procedure in title/abstract (default rule, group C)"
+R0216,X2,"no search procedure in title/abstract (default rule, group C)"
+R0218,X2,"no search procedure in title/abstract (default rule, group C)"
+R0221,X2,"no search procedure in title/abstract (default rule, group C)"
+R0222,X2,"no search procedure in title/abstract (default rule, group C)"
+R0223,X2,"no search procedure in title/abstract (default rule, group C)"
+R0224,X2,"no search procedure in title/abstract (default rule, group C)"
+R0232,X2,"no search procedure in title/abstract (default rule, group C)"
+R0234,X2,"no search procedure in title/abstract (default rule, group C)"
+R0235,X2,"no search procedure in title/abstract (default rule, group C)"
+R0238,X2,"no search procedure in title/abstract (default rule, group C)"
+R0240,X2,"no search procedure in title/abstract (default rule, group C)"
+R0243,X2,"no search procedure in title/abstract (default rule, group C)"
+R0244,X2,"no search procedure in title/abstract (default rule, group C)"
+R0245,QU,physics-guided Informer + BO; PINN? [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0246,X2,"no search procedure in title/abstract (default rule, group C)"
+R0247,X2,"no search procedure in title/abstract (default rule, group C)"
+R0250,X2,"no search procedure in title/abstract (default rule, group C)"
+R0251,X2,"no search procedure in title/abstract (default rule, group C)"
+R0253,X2,"no search procedure in title/abstract (default rule, group C)"
+R0254,X2,"no search procedure in title/abstract (default rule, group C)"
+R0260,X2,"no search procedure in title/abstract (default rule, group C)"
+R0262,X2,"no search procedure in title/abstract (default rule, group C)"
+R0263,QC,hierarchical MOO PINN
+R0264,X2,"no search procedure in title/abstract (default rule, group C)"
+R0265,X2,"no search procedure in title/abstract (default rule, group C)"
+R0266,X2,"no search procedure in title/abstract (default rule, group C)"
+R0269,X2,"no search procedure in title/abstract (default rule, group C)"
+R0272,X2,"no search procedure in title/abstract (default rule, group C)"
+R0273,X2,"no search procedure in title/abstract (default rule, group C)"
+R0281,X2,"no search procedure in title/abstract (default rule, group C)"
+R0284,X2,"no search procedure in title/abstract (default rule, group C)"
+R0288,X2,"no search procedure in title/abstract (default rule, group C)"
+R0291,X2,"no search procedure in title/abstract (default rule, group C)"
+R0295,X2,"no search procedure in title/abstract (default rule, group C)"
+R0298,X2,"no search procedure in title/abstract (default rule, group C)"
+R0299,X2,"no search procedure in title/abstract (default rule, group C)"
+R0303,X2,"no search procedure in title/abstract (default rule, group C)"
+R0309,X2,"no search procedure in title/abstract (default rule, group C)"
+R0311,X2,"no search procedure in title/abstract (default rule, group C)"
+R0314,X2,"no search procedure in title/abstract (default rule, group C)"
+R0318,X2,"no search procedure in title/abstract (default rule, group C)"
+R0322,X2,"no search procedure in title/abstract (default rule, group C)"
+R0325,X2,"no search procedure in title/abstract (default rule, group C)"
+R0329,X2,"no search procedure in title/abstract (default rule, group C)"
+R0330,X2,"no search procedure in title/abstract (default rule, group C)"
+R0337,X2,"no search procedure in title/abstract (default rule, group C)"
+R0339,X2,"no search procedure in title/abstract (default rule, group C)"
+R0341,X2,"no search procedure in title/abstract (default rule, group C)"
+R0343,X2,"no search procedure in title/abstract (default rule, group C)"
+R0347,QC,numerical study of HP settings
+R0348,X2,"no search procedure in title/abstract (default rule, group C)"
+R0349,X2,"no search procedure in title/abstract (default rule, group C)"
+R0353,X2,"no search procedure in title/abstract (default rule, group C)"
+R0357,X2,"no search procedure in title/abstract (default rule, group C)"
+R0358,X2,"no search procedure in title/abstract (default rule, group C)"
+R0359,X2,"no search procedure in title/abstract (default rule, group C)"
+R0360,X2,"no search procedure in title/abstract (default rule, group C)"
+R0362,X2,"no search procedure in title/abstract (default rule, group C)"
+R0364,X2,"no search procedure in title/abstract (default rule, group C)"
+R0365,X2,"no search procedure in title/abstract (default rule, group C)"
+R0366,X2,"no search procedure in title/abstract (default rule, group C)"
+R0368,X2,"no search procedure in title/abstract (default rule, group C)"
+R0369,X2,"no search procedure in title/abstract (default rule, group C)"
+R0373,X2,"no search procedure in title/abstract (default rule, group C)"
+R0374,X2,"no search procedure in title/abstract (default rule, group C)"
+R0375,X2,"no search procedure in title/abstract (default rule, group C)"
+R0376,X2,"no search procedure in title/abstract (default rule, group C)"
+R0378,X2,"no search procedure in title/abstract (default rule, group C)"
+R0380,X2,"no search procedure in title/abstract (default rule, group C)"
+R0381,X2,"no search procedure in title/abstract (default rule, group C)"
+R0382,X2,"no search procedure in title/abstract (default rule, group C)"
+R0384,X2,"no search procedure in title/abstract (default rule, group C)"
+R0385,X2,"no search procedure in title/abstract (default rule, group C)"
+R0386,X2,"no search procedure in title/abstract (default rule, group C)"
+R0387,X2,"no search procedure in title/abstract (default rule, group C)"
+R0388,X2,"no search procedure in title/abstract (default rule, group C)"
+R0392,X2,"no search procedure in title/abstract (default rule, group C)"
+R0395,X2,"no search procedure in title/abstract (default rule, group C)"
+R0396,X2,"no search procedure in title/abstract (default rule, group C)"
+R0397,X2,"no search procedure in title/abstract (default rule, group C)"
+R0399,X2,"no search procedure in title/abstract (default rule, group C)"
+R0400,X2,"no search procedure in title/abstract (default rule, group C)"
+R0402,X2,"no search procedure in title/abstract (default rule, group C)"
+R0404,X2,"no search procedure in title/abstract (default rule, group C)"
+R0407,X2,"no search procedure in title/abstract (default rule, group C)"
+R0408,X2,"no search procedure in title/abstract (default rule, group C)"
+R0409,X2,"no search procedure in title/abstract (default rule, group C)"
+R0410,X2,"no search procedure in title/abstract (default rule, group C)"
+R0412,X2,"no search procedure in title/abstract (default rule, group C)"
+R0413,X2,"no search procedure in title/abstract (default rule, group C)"
+R0415,X2,"no search procedure in title/abstract (default rule, group C)"
+R0416,X2,"no search procedure in title/abstract (default rule, group C)"
+R0417,X2,"no search procedure in title/abstract (default rule, group C)"
+R0418,X2,"no search procedure in title/abstract (default rule, group C)"
+R0419,X2,"no search procedure in title/abstract (default rule, group C)"
+R0422,X2,"no search procedure in title/abstract (default rule, group C)"
+R0423,X2,"no search procedure in title/abstract (default rule, group C)"
+R0425,X2,"no search procedure in title/abstract (default rule, group C)"
+R0426,X2,"no search procedure in title/abstract (default rule, group C)"
+R0429,X2,"no search procedure in title/abstract (default rule, group C)"
+R0431,X2,"no search procedure in title/abstract (default rule, group C)"
+R0432,X2,"no search procedure in title/abstract (default rule, group C)"
+R0439,X2,"no search procedure in title/abstract (default rule, group C)"
+R0440,X2,"no search procedure in title/abstract (default rule, group C)"
+R0443,X2,"no search procedure in title/abstract (default rule, group C)"
+R0445,X2,"no search procedure in title/abstract (default rule, group C)"
+R0446,X2,"no search procedure in title/abstract (default rule, group C)"
+R0447,QU,optimised PINN; no abstract [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0452,U,optimized hybrid LSTM-PINN; no abstract
+R0453,X2,"no search procedure in title/abstract (default rule, group C)"
+R0455,X2,"no search procedure in title/abstract (default rule, group C)"
+R0456,X2,"no search procedure in title/abstract (default rule, group C)"
+R0459,X2,"no search procedure in title/abstract (default rule, group C)"
+R0465,X2,"no search procedure in title/abstract (default rule, group C)"
+R0469,X2,"no search procedure in title/abstract (default rule, group C)"
+R0472,X2,"no search procedure in title/abstract (default rule, group C)"
+R0474,X2,"no search procedure in title/abstract (default rule, group C)"
+R0476,U,BO hybrid LSTM-PINN; no abstract
+R0477,QU,training HP analysis [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0478,X2,"no search procedure in title/abstract (default rule, group C)"
+R0480,X2,"no search procedure in title/abstract (default rule, group C)"
+R0483,X2,"no search procedure in title/abstract (default rule, group C)"
+R0484,X2,"no search procedure in title/abstract (default rule, group C)"
+R0486,X2,"no search procedure in title/abstract (default rule, group C)"
+R0488,X2,"no search procedure in title/abstract (default rule, group C)"
+R0489,X2,"no search procedure in title/abstract (default rule, group C)"
+R0490,X2,"no search procedure in title/abstract (default rule, group C)"
+R0491,X2,"no search procedure in title/abstract (default rule, group C)"
+R0494,X2,"no search procedure in title/abstract (default rule, group C)"
+R0498,X2,"no search procedure in title/abstract (default rule, group C)"
+R0503,X2,"no search procedure in title/abstract (default rule, group C)"
+R0504,QU,varied HPs study [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0509,X2,"no search procedure in title/abstract (default rule, group C)"
+R0510,X2,"no search procedure in title/abstract (default rule, group C)"
+R0511,X2,"no search procedure in title/abstract (default rule, group C)"
+R0513,X2,"no search procedure in title/abstract (default rule, group C)"
+R0515,X2,"no search procedure in title/abstract (default rule, group C)"
+R0518,X2,"no search procedure in title/abstract (default rule, group C)"
+R0519,X2,"no search procedure in title/abstract (default rule, group C)"
+R0520,X2,"no search procedure in title/abstract (default rule, group C)"
+R0523,X2,"no search procedure in title/abstract (default rule, group C)"
+R0526,QC,regime-specific HP optimisation in SciML
+R0528,X2,"no search procedure in title/abstract (default rule, group C)"
+R0529,X2,"no search procedure in title/abstract (default rule, group C)"
+R0530,X2,"no search procedure in title/abstract (default rule, group C)"
+R0531,X2,"no search procedure in title/abstract (default rule, group C)"
+R0532,X2,"no search procedure in title/abstract (default rule, group C)"
+R0534,QC,Grechneva et al. 2025 (eLibrary E4): search for optimal model parameters
+R0537,X2,"no search procedure in title/abstract (default rule, group C)"
+R0539,X2,"no search procedure in title/abstract (default rule, group C)"
+R0541,X2,"no search procedure in title/abstract (default rule, group C)"
+R0542,X2,"no search procedure in title/abstract (default rule, group C)"
+R0544,X2,"no search procedure in title/abstract (default rule, group C)"
+R0547,X2,"no search procedure in title/abstract (default rule, group C)"
+R0548,X2,"no search procedure in title/abstract (default rule, group C)"
+R0549,X2,"no search procedure in title/abstract (default rule, group C)"
+R0550,X2,"no search procedure in title/abstract (default rule, group C)"
+R0551,X2,"no search procedure in title/abstract (default rule, group C)"
+R0552,X2,"no search procedure in title/abstract (default rule, group C)"
+R0556,X2,"no search procedure in title/abstract (default rule, group C)"
+R0559,X2,"no search procedure in title/abstract (default rule, group C)"
+R0560,X2,"no search procedure in title/abstract (default rule, group C)"
+R0561,X2,"no search procedure in title/abstract (default rule, group C)"
+R0562,X2,"no search procedure in title/abstract (default rule, group C)"
+R0563,X2,"no search procedure in title/abstract (default rule, group C)"
+R0564,X2,"no search procedure in title/abstract (default rule, group C)"
+R0565,X2,"no search procedure in title/abstract (default rule, group C)"
+R0566,X2,"no search procedure in title/abstract (default rule, group C)"
+R0567,X2,"no search procedure in title/abstract (default rule, group C)"
+R0568,X2,"no search procedure in title/abstract (default rule, group C)"
+R0570,X2,"no search procedure in title/abstract (default rule, group C)"
+R0572,X2,"no search procedure in title/abstract (default rule, group C)"
+R0573,X2,"no search procedure in title/abstract (default rule, group C)"
+R0574,X2,"no search procedure in title/abstract (default rule, group C)"
+R0575,X2,"no search procedure in title/abstract (default rule, group C)"
+R0578,X2,"no search procedure in title/abstract (default rule, group C)"
+R0585,X2,"no search procedure in title/abstract (default rule, group C)"
+R0587,X2,"no search procedure in title/abstract (default rule, group C)"
+R0589,X2,"no search procedure in title/abstract (default rule, group C)"
+R0597,X2,"no search procedure in title/abstract (default rule, group C)"
+R0603,X2,"no search procedure in title/abstract (default rule, group C)"
+R0605,X2,"no search procedure in title/abstract (default rule, group C)"
+R0606,X2,"no search procedure in title/abstract (default rule, group C)"
+R0608,X2,"no search procedure in title/abstract (default rule, group C)"
+R0610,X2,"no search procedure in title/abstract (default rule, group C)"
+R0614,X2,"no search procedure in title/abstract (default rule, group C)"
+R0615,X2,"no search procedure in title/abstract (default rule, group C)"
+R0618,X2,"no search procedure in title/abstract (default rule, group C)"
+R0623,X2,"no search procedure in title/abstract (default rule, group C)"
+R0624,X2,"no search procedure in title/abstract (default rule, group C)"
+R0625,X2,"no search procedure in title/abstract (default rule, group C)"
+R0629,X2,"no search procedure in title/abstract (default rule, group C)"
+R0630,X2,"no search procedure in title/abstract (default rule, group C)"
+R0637,X2,"no search procedure in title/abstract (default rule, group C)"
+R0638,X2,"no search procedure in title/abstract (default rule, group C)"
+R0640,X2,"no search procedure in title/abstract (default rule, group C)"
+R0642,X2,"no search procedure in title/abstract (default rule, group C)"
+R0647,X2,"no search procedure in title/abstract (default rule, group C)"
+R0650,U,BO GRU-PINN; no abstract
+R0653,QU,golden jackal + PINN [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0656,X2,"no search procedure in title/abstract (default rule, group C)"
+R0658,X2,"no search procedure in title/abstract (default rule, group C)"
+R0660,X2,"no search procedure in title/abstract (default rule, group C)"
+R0666,X2,"no search procedure in title/abstract (default rule, group C)"
+R0667,X2,"no search procedure in title/abstract (default rule, group C)"
+R0672,X2,"no search procedure in title/abstract (default rule, group C)"
+R0678,X2,"no search procedure in title/abstract (default rule, group C)"
+R0682,X2,"no search procedure in title/abstract (default rule, group C)"
+R0686,X2,"no search procedure in title/abstract (default rule, group C)"
+R0687,X2,"no search procedure in title/abstract (default rule, group C)"
+R0688,X2,"no search procedure in title/abstract (default rule, group C)"
+R0689,X2,"no search procedure in title/abstract (default rule, group C)"
+R0690,X2,"no search procedure in title/abstract (default rule, group C)"
+R0695,X2,"no search procedure in title/abstract (default rule, group C)"
+R0696,X2,"no search procedure in title/abstract (default rule, group C)"
+R0700,X2,"no search procedure in title/abstract (default rule, group C)"
+R0701,X2,"no search procedure in title/abstract (default rule, group C)"
+R0704,QC,optimising PINN for Reynolds equation
+R0708,X2,"no search procedure in title/abstract (default rule, group C)"
+R0711,X2,"no search procedure in title/abstract (default rule, group C)"
+R0712,X2,"no search procedure in title/abstract (default rule, group C)"
+R0713,X2,"no search procedure in title/abstract (default rule, group C)"
+R0715,X2,"no search procedure in title/abstract (default rule, group C)"
+R0718,X2,"no search procedure in title/abstract (default rule, group C)"
+R0720,QC,PIKAN architecture/HP impacts
+R0722,X2,"no search procedure in title/abstract (default rule, group C)"
+R0724,X2,"no search procedure in title/abstract (default rule, group C)"
+R0727,X2,"no search procedure in title/abstract (default rule, group C)"
+R0731,X2,"no search procedure in title/abstract (default rule, group C)"
+R0732,X2,"no search procedure in title/abstract (default rule, group C)"
+R0733,X2,"no search procedure in title/abstract (default rule, group C)"
+R0741,X2,"no search procedure in title/abstract (default rule, group C)"
+R0742,X2,"no search procedure in title/abstract (default rule, group C)"
+R0743,X2,"no search procedure in title/abstract (default rule, group C)"
+R0744,X2,"no search procedure in title/abstract (default rule, group C)"
+R0745,X2,"no search procedure in title/abstract (default rule, group C)"
+R0748,X2,"no search procedure in title/abstract (default rule, group C)"
+R0749,X2,"no search procedure in title/abstract (default rule, group C)"
+R0750,X2,"no search procedure in title/abstract (default rule, group C)"
+R0752,X2,"no search procedure in title/abstract (default rule, group C)"
+R0755,X2,"no search procedure in title/abstract (default rule, group C)"
+R0756,X2,"no search procedure in title/abstract (default rule, group C)"
+R0759,X2,"no search procedure in title/abstract (default rule, group C)"
+R0760,X2,"no search procedure in title/abstract (default rule, group C)"
+R0763,X2,"no search procedure in title/abstract (default rule, group C)"
+R0764,X2,"no search procedure in title/abstract (default rule, group C)"
+R0771,X2,"no search procedure in title/abstract (default rule, group C)"
+R0773,X2,"no search procedure in title/abstract (default rule, group C)"
+R0774,X2,"no search procedure in title/abstract (default rule, group C)"
+R0788,X2,"no search procedure in title/abstract (default rule, group C)"
+R0791,X2,"no search procedure in title/abstract (default rule, group C)"
+R0792,X2,"no search procedure in title/abstract (default rule, group C)"
+R0796,X2,"no search procedure in title/abstract (default rule, group C)"
+R0801,X2,"no search procedure in title/abstract (default rule, group C)"
+R0803,C,heuristic algorithm tunes MW-PINN HPs
+R0804,X2,"no search procedure in title/abstract (default rule, group C)"
+R0808,X2,"no search procedure in title/abstract (default rule, group C)"
+R0809,X2,"no search procedure in title/abstract (default rule, group C)"
+R0810,X2,"no search procedure in title/abstract (default rule, group C)"
+R0811,X2,"no search procedure in title/abstract (default rule, group C)"
+R0812,X2,"no search procedure in title/abstract (default rule, group C)"
+R0813,X2,"no search procedure in title/abstract (default rule, group C)"
+R0820,X2,"no search procedure in title/abstract (default rule, group C)"
+R0822,DUP,duplicate of R0593 (Auto-PICNN)
+R0827,X2,"no search procedure in title/abstract (default rule, group C)"
+R0829,X2,"no search procedure in title/abstract (default rule, group C)"
+R0830,X2,"no search procedure in title/abstract (default rule, group C)"
+R0838,X2,"no search procedure in title/abstract (default rule, group C)"
+R0843,X2,"no search procedure in title/abstract (default rule, group C)"
+R0844,QC,empirical loss-weight optimisation
+R0845,X2,"no search procedure in title/abstract (default rule, group C)"
+R0847,X2,"no search procedure in title/abstract (default rule, group C)"
+R0849,X2,"no search procedure in title/abstract (default rule, group C)"
+R0850,X2,"no search procedure in title/abstract (default rule, group C)"
+R0851,X2,"no search procedure in title/abstract (default rule, group C)"
+R0853,X2,"no search procedure in title/abstract (default rule, group C)"
+R0854,X2,"no search procedure in title/abstract (default rule, group C)"
+R0858,X2,"no search procedure in title/abstract (default rule, group C)"
+R0859,X2,"no search procedure in title/abstract (default rule, group C)"
+R0860,X2,"no search procedure in title/abstract (default rule, group C)"
+R0861,X2,"no search procedure in title/abstract (default rule, group C)"
+R0863,X2,"no search procedure in title/abstract (default rule, group C)"
+R0865,X2,"no search procedure in title/abstract (default rule, group C)"
+R0868,QU,HPs influencing generalisation [QU: at most routine use or X3/X6 -> not core; no full text needed under core-only scope]
+R0869,X2,"no search procedure in title/abstract (default rule, group C)"
+R0872,X2,"no search procedure in title/abstract (default rule, group C)"
+R0874,X2,"no search procedure in title/abstract (default rule, group C)"
+R0875,X2,"no search procedure in title/abstract (default rule, group C)"
+R0877,X2,"no search procedure in title/abstract (default rule, group C)"
+R0879,X2,"no search procedure in title/abstract (default rule, group C)"
+R0881,X2,"no search procedure in title/abstract (default rule, group C)"
+R0884,X2,"no search procedure in title/abstract (default rule, group C)"
+R0888,X2,"no search procedure in title/abstract (default rule, group C)"
+R0889,X2,"no search procedure in title/abstract (default rule, group C)"
+R0891,X2,"no search procedure in title/abstract (default rule, group C)"
+R0892,X2,"no search procedure in title/abstract (default rule, group C)"
+R0893,X2,"no search procedure in title/abstract (default rule, group C)"
+R0896,X2,"no search procedure in title/abstract (default rule, group C)"
+R0897,X2,"no search procedure in title/abstract (default rule, group C)"
+R0898,X2,"no search procedure in title/abstract (default rule, group C)"
+R0899,X2,"no search procedure in title/abstract (default rule, group C)"
+R0900,X2,"no search procedure in title/abstract (default rule, group C)"
+R0902,X2,"no search procedure in title/abstract (default rule, group C)"
+R0903,X2,"no search procedure in title/abstract (default rule, group C)"
+R0908,X2,"no search procedure in title/abstract (default rule, group C)"
+R0912,X2,"no search procedure in title/abstract (default rule, group C)"
+R0913,X2,"no search procedure in title/abstract (default rule, group C)"
+R0915,X2,"no search procedure in title/abstract (default rule, group C)"
+R0916,X2,"no search procedure in title/abstract (default rule, group C)"
+R0917,X2,"no search procedure in title/abstract (default rule, group C)"
+R0918,X2,"no search procedure in title/abstract (default rule, group C)"
+R0919,X2,"no search procedure in title/abstract (default rule, group C)"
+R0920,X2,"no search procedure in title/abstract (default rule, group C)"
+R0922,X2,"no search procedure in title/abstract (default rule, group C)"
+R0923,X2,"no search procedure in title/abstract (default rule, group C)"
+R0925,X2,"no search procedure in title/abstract (default rule, group C)"
+R0927,X2,"no search procedure in title/abstract (default rule, group C)"
+R0929,X2,"no search procedure in title/abstract (default rule, group C)"
+R0931,X2,"no search procedure in title/abstract (default rule, group C)"
+R0932,X2,"no search procedure in title/abstract (default rule, group C)"
+R0933,X2,"no search procedure in title/abstract (default rule, group C)"
+R0935,X2,"no search procedure in title/abstract (default rule, group C)"
+R0937,X2,"no search procedure in title/abstract (default rule, group C)"
+R0941,X2,"no search procedure in title/abstract (default rule, group C)"
+R0943,X2,"no search procedure in title/abstract (default rule, group C)"
+R0944,X2,"no search procedure in title/abstract (default rule, group C)"
+R0945,X2,"no search procedure in title/abstract (default rule, group C)"
+R0951,X2,"no search procedure in title/abstract (default rule, group C)"
+R0957,X2,"no search procedure in title/abstract (default rule, group C)"
+R0963,X2,"no search procedure in title/abstract (default rule, group C)"
+R0966,X2,"no search procedure in title/abstract (default rule, group C)"
+R0967,X2,"no search procedure in title/abstract (default rule, group C)"
+R0968,X2,"no search procedure in title/abstract (default rule, group C)"
+R0969,X2,"no search procedure in title/abstract (default rule, group C)"
+R0970,X2,"no search procedure in title/abstract (default rule, group C)"
+R0971,X2,"no search procedure in title/abstract (default rule, group C)"
+R0972,X2,"no search procedure in title/abstract (default rule, group C)"
+R0973,X2,"no search procedure in title/abstract (default rule, group C)"
+R0975,X2,"no search procedure in title/abstract (default rule, group C)"
+R0976,X2,"no search procedure in title/abstract (default rule, group C)"
+R0978,X2,"no search procedure in title/abstract (default rule, group C)"
+R0983,X2,"no search procedure in title/abstract (default rule, group C)"
+R0986,X2,"no search procedure in title/abstract (default rule, group C)"
+R0987,X2,"no search procedure in title/abstract (default rule, group C)"
+R0990,X2,"no search procedure in title/abstract (default rule, group C)"
+R0993,X2,"no search procedure in title/abstract (default rule, group C)"
+R0994,X2,"no search procedure in title/abstract (default rule, group C)"
+R0995,X2,"no search procedure in title/abstract (default rule, group C)"
+R0999,X2,"no search procedure in title/abstract (default rule, group C)"
+R1000,X2,"no search procedure in title/abstract (default rule, group C)"
+R1001,X2,"no search procedure in title/abstract (default rule, group C)"
+R1003,X2,"no search procedure in title/abstract (default rule, group C)"
+R1007,X2,"no search procedure in title/abstract (default rule, group C)"
+R1008,X2,"no search procedure in title/abstract (default rule, group C)"
+R1010,X2,"no search procedure in title/abstract (default rule, group C)"
+R1016,X2,"no search procedure in title/abstract (default rule, group C)"
+R1017,X2,"no search procedure in title/abstract (default rule, group C)"
+R1018,X2,"no search procedure in title/abstract (default rule, group C)"
+R1019,X2,"no search procedure in title/abstract (default rule, group C)"
+R1020,X2,"no search procedure in title/abstract (default rule, group C)"
+R1021,X2,"no search procedure in title/abstract (default rule, group C)"
+R1022,X2,"no search procedure in title/abstract (default rule, group C)"
+R1024,X2,"no search procedure in title/abstract (default rule, group C)"
+R1026,X2,"no search procedure in title/abstract (default rule, group C)"
+R1028,X2,"no search procedure in title/abstract (default rule, group C)"
+R1031,X2,"no search procedure in title/abstract (default rule, group C)"
+R1033,X2,"no search procedure in title/abstract (default rule, group C)"
+R1034,X2,"no search procedure in title/abstract (default rule, group C)"
+R1035,X2,"no search procedure in title/abstract (default rule, group C)"
+R1036,X2,"no search procedure in title/abstract (default rule, group C)"
+R1037,X2,"no search procedure in title/abstract (default rule, group C)"
+R1040,X2,"no search procedure in title/abstract (default rule, group C)"
+R1041,X2,"no search procedure in title/abstract (default rule, group C)"
+R1042,X2,"no search procedure in title/abstract (default rule, group C)"
+R1044,X2,"no search procedure in title/abstract (default rule, group C)"
+R1045,X2,"no search procedure in title/abstract (default rule, group C)"
+R1049,X2,"no search procedure in title/abstract (default rule, group C)"
+R1050,X2,"no search procedure in title/abstract (default rule, group C)"
+R1051,X2,"no search procedure in title/abstract (default rule, group C)"
+R1054,X2,"no search procedure in title/abstract (default rule, group C)"
+R1055,X2,"no search procedure in title/abstract (default rule, group C)"

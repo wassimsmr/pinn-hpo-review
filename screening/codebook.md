@@ -32,6 +32,8 @@
 | proxy | Training-free score |
 | NR / unclear | Not reported |
 
+For REF studies, `audit_coded.csv` column `ref_subtype` gives the severity: *search objective* (error against the reference is part of the search objective, 18), *final choice / reference variant only* (search is leakage-free but the final configuration or a reference variant is chosen with the reference, 3), *separate validation subset of reference solution* (2).
+
 Other audited fields: `equal_budget`, `baselines`, `n_search_runs`, `stat_test`, `code`. Each is coded as reported in the paper; nothing is inferred.
 
 ## Protocol amendments made during screening
